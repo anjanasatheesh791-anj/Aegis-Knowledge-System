@@ -1,0 +1,23 @@
+{
+    "dataset_inventory_count": 20,
+    "unified_record_count": 24,
+    "input_record_counts": {
+        "pdf_extraction.jsonl": 12,
+        "document_extraction.jsonl": 5,
+        "excel_extraction.jsonl": 2,
+        "image_inventory.jsonl": 4,
+        "ocr_extraction.jsonl": 5
+    },
+    "records_by_file_type": {
+        "pdf": 13,
+        "html": 1,
+        "docx": 2,
+        "pptx": 1,
+        "json": 1,
+        "xlsx": 2,
+        "png": 4
+    },
+    "files_missing_from_extraction_records": [],
+    "output_file": "data\\processed\\unified_extraction.jsonl",
+    "note": "Image metadata is not image-content understanding. OCR text is separate from verified diagram relationships. Missing extraction outputs must be investigated."
+}

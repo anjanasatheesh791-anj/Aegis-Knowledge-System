@@ -1,0 +1,12 @@
+{
+    "input_facts": 544,
+    "revision_events": 5,
+    "known_revision_findings": 3,
+    "possible_conflicts_for_review": 0,
+    "original_facts_modified": false,
+    "outputs": [
+        "revision_events.jsonl",
+        "revision_findings.jsonl",
+        "conflict_analysis.jsonl"
+    ]
+}

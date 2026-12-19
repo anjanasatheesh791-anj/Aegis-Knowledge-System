@@ -1,0 +1,22 @@
+{
+    "input_fact_count": 544,
+    "resolved_mentions": 488,
+    "resolved_components": {
+        "PLC-03": 47,
+        "HPU": 113,
+        "PS-04A": 80,
+        "IV-21": 61,
+        "TB-7": 19,
+        "PS-04": 67,
+        "A19": 14,
+        "A17": 44,
+        "A18": 10,
+        "PS-40": 15,
+        "Q1": 9,
+        "T1": 9
+    },
+    "alias_registry_entries": 32,
+    "original_facts_modified": false,
+    "alias_evidence_source": "component_register.xlsx",
+    "output_file": "C:\\Users\\anjan\\OneDrive\\Documents\\Aegis Knowledge System\\data\\processed\\entity_resolution.jsonl"
+}

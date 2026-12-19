@@ -1,0 +1,20 @@
+{
+    "input_record_count": 24,
+    "total_fact_count": 531,
+    "facts_by_source_type": {
+        "pdf": 311,
+        "html": 45,
+        "docx": 12,
+        "pptx": 12,
+        "json": 25,
+        "xlsx": 75,
+        "png": 51
+    },
+    "facts_by_extraction_method": {
+        "rule_based": 459,
+        "ocr": 72
+    },
+    "low_trust_fact_count": 8,
+    "output_file": "data\\processed\\knowledge_facts.jsonl",
+    "note": "Facts are preserved separately. This stage does not perform entity resolution or conflict resolution."
+}

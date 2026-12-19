@@ -1,0 +1,142 @@
+[
+    {
+        "file_name": "configuration_export.json",
+        "file_path": "data\\raw\\aegis-dataset\\configuration\\configuration_export.json",
+        "extension": ".json",
+        "category": "configuration",
+        "supported": true
+    },
+    {
+        "file_name": "system_diagram_electrical.png",
+        "file_path": "data\\raw\\aegis-dataset\\diagrams\\system_diagram_electrical.png",
+        "extension": ".png",
+        "category": "diagrams",
+        "supported": true
+    },
+    {
+        "file_name": "system_diagram_hydraulic.pdf",
+        "file_path": "data\\raw\\aegis-dataset\\diagrams\\system_diagram_hydraulic.pdf",
+        "extension": ".pdf",
+        "category": "diagrams",
+        "supported": true
+    },
+    {
+        "file_name": "wiring_diagram.pdf",
+        "file_path": "data\\raw\\aegis-dataset\\diagrams\\wiring_diagram.pdf",
+        "extension": ".pdf",
+        "category": "diagrams",
+        "supported": true
+    },
+    {
+        "file_name": "ECN-1042.pdf",
+        "file_path": "data\\raw\\aegis-dataset\\engineering_bulletins\\ECN-1042.pdf",
+        "extension": ".pdf",
+        "category": "engineering_bulletins",
+        "supported": true
+    },
+    {
+        "file_name": "ECN-1058.pdf",
+        "file_path": "data\\raw\\aegis-dataset\\engineering_bulletins\\ECN-1058.pdf",
+        "extension": ".pdf",
+        "category": "engineering_bulletins",
+        "supported": true
+    },
+    {
+        "file_name": "training_slide_excerpt.pptx",
+        "file_path": "data\\raw\\aegis-dataset\\extra\\training_slide_excerpt.pptx",
+        "extension": ".pptx",
+        "category": "extra",
+        "supported": true
+    },
+    {
+        "file_name": "site_survey_notes.docx",
+        "file_path": "data\\raw\\aegis-dataset\\low_trust\\site_survey_notes.docx",
+        "extension": ".docx",
+        "category": "low_trust",
+        "supported": true
+    },
+    {
+        "file_name": "legacy_manual_v1.html",
+        "file_path": "data\\raw\\aegis-dataset\\manuals\\legacy_manual_v1.html",
+        "extension": ".html",
+        "category": "manuals",
+        "supported": true
+    },
+    {
+        "file_name": "maintenance_manual.pdf",
+        "file_path": "data\\raw\\aegis-dataset\\manuals\\maintenance_manual.pdf",
+        "extension": ".pdf",
+        "category": "manuals",
+        "supported": true
+    },
+    {
+        "file_name": "operator_manual.pdf",
+        "file_path": "data\\raw\\aegis-dataset\\manuals\\operator_manual.pdf",
+        "extension": ".pdf",
+        "category": "manuals",
+        "supported": true
+    },
+    {
+        "file_name": "safety_data_sheet_hydraulic_fluid.pdf",
+        "file_path": "data\\raw\\aegis-dataset\\noise\\safety_data_sheet_hydraulic_fluid.pdf",
+        "extension": ".pdf",
+        "category": "noise",
+        "supported": true
+    },
+    {
+        "file_name": "alarm_reference.pdf",
+        "file_path": "data\\raw\\aegis-dataset\\reference\\alarm_reference.pdf",
+        "extension": ".pdf",
+        "category": "reference",
+        "supported": true
+    },
+    {
+        "file_name": "component_register.xlsx",
+        "file_path": "data\\raw\\aegis-dataset\\reference\\component_register.xlsx",
+        "extension": ".xlsx",
+        "category": "reference",
+        "supported": true
+    },
+    {
+        "file_name": "revision_history.xlsx",
+        "file_path": "data\\raw\\aegis-dataset\\reference\\revision_history.xlsx",
+        "extension": ".xlsx",
+        "category": "reference",
+        "supported": true
+    },
+    {
+        "file_name": "terminology_glossary.docx",
+        "file_path": "data\\raw\\aegis-dataset\\reference\\terminology_glossary.docx",
+        "extension": ".docx",
+        "category": "reference",
+        "supported": true
+    },
+    {
+        "file_name": "scanned_appendix_calibration.pdf",
+        "file_path": "data\\raw\\aegis-dataset\\scans\\scanned_appendix_calibration.pdf",
+        "extension": ".pdf",
+        "category": "scans",
+        "supported": true
+    },
+    {
+        "file_name": "screen_01_home.png",
+        "file_path": "data\\raw\\aegis-dataset\\screenshots\\screen_01_home.png",
+        "extension": ".png",
+        "category": "screenshots",
+        "supported": true
+    },
+    {
+        "file_name": "screen_02_alarms.png",
+        "file_path": "data\\raw\\aegis-dataset\\screenshots\\screen_02_alarms.png",
+        "extension": ".png",
+        "category": "screenshots",
+        "supported": true
+    },
+    {
+        "file_name": "screen_03_diagnostics.png",
+        "file_path": "data\\raw\\aegis-dataset\\screenshots\\screen_03_diagnostics.png",
+        "extension": ".png",
+        "category": "screenshots",
+        "supported": true
+    }
+]
