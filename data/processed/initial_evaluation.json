@@ -2,74 +2,64 @@
     {
         "question_number": 1,
         "question": "What must be true before starting the Hydraulic Power Unit?",
-        "status": "evidence_found",
-        "answer": "Relevant evidence was found in the knowledge base. Review the supporting records below before treating them as a confirmed answer.",
+        "status": "answered",
+        "answer": "Before starting the Hydraulic Power Unit, the following startup interlocks must be satisfied:\nIV-21: OPEN\nEmergency stop circuit: RESET\nMaintenance panel: CLOSED\nHydraulic fluid level: NORMAL",
         "evidence": [
             {
-                "fact_id": "F00159",
-                "score": 7,
-                "value": "4.3 Starting the Hydraulic Power Unit",
-                "attribute": "statement",
-                "evidence_text": "4.3 Starting the Hydraulic Power Unit",
-                "source_file": "operator_manual.pdf",
+                "fact_id": "F00365",
+                "entity_id": "JSON:startup_interlocks",
+                "score": 10,
+                "value": "OPEN",
+                "attribute": "startup_interlocks_valve_iv21_required_state",
+                "evidence_text": "startup_interlocks.valve_iv21_required_state: OPEN",
+                "source_file": "configuration_export.json",
                 "source_location": {
-                    "page_number": 1
+                    "key_path": "startup_interlocks.valve_iv21_required_state"
                 },
                 "document_revision": null,
                 "effective_date": null,
                 "extraction_method": "rule_based"
             },
             {
-                "fact_id": "F00005",
-                "score": 6,
-                "value": "Hydraulic Power Unit",
-                "attribute": "statement",
-                "evidence_text": "Hydraulic Power Unit",
-                "source_file": "system_diagram_hydraulic.pdf",
+                "fact_id": "F00366",
+                "entity_id": "JSON:startup_interlocks",
+                "score": 10,
+                "value": "RESET",
+                "attribute": "startup_interlocks_estop_required_state",
+                "evidence_text": "startup_interlocks.estop_required_state: RESET",
+                "source_file": "configuration_export.json",
                 "source_location": {
-                    "page_number": 1
+                    "key_path": "startup_interlocks.estop_required_state"
                 },
                 "document_revision": null,
                 "effective_date": null,
                 "extraction_method": "rule_based"
             },
             {
-                "fact_id": "F00044",
-                "score": 6,
-                "value": "Hydraulic Power Unit (HPU)",
-                "attribute": "statement",
-                "evidence_text": "Hydraulic Power Unit (HPU)",
-                "source_file": "ECN-1042.pdf",
+                "fact_id": "F00367",
+                "entity_id": "JSON:startup_interlocks",
+                "score": 10,
+                "value": "CLOSED",
+                "attribute": "startup_interlocks_maintenance_panel_required_state",
+                "evidence_text": "startup_interlocks.maintenance_panel_required_state: CLOSED",
+                "source_file": "configuration_export.json",
                 "source_location": {
-                    "page_number": 1
+                    "key_path": "startup_interlocks.maintenance_panel_required_state"
                 },
                 "document_revision": null,
                 "effective_date": null,
                 "extraction_method": "rule_based"
             },
             {
-                "fact_id": "F00135",
-                "score": 6,
-                "value": "industrial press lines. The system is built around the Hydraulic Power Unit (HPU), which supplies pressurized",
-                "attribute": "statement",
-                "evidence_text": "industrial press lines. The system is built around the Hydraulic Power Unit (HPU), which supplies pressurized",
-                "source_file": "operator_manual.pdf",
+                "fact_id": "F00368",
+                "entity_id": "JSON:startup_interlocks",
+                "score": 10,
+                "value": "NORMAL",
+                "attribute": "startup_interlocks_fluid_level_required_band",
+                "evidence_text": "startup_interlocks.fluid_level_required_band: NORMAL",
+                "source_file": "configuration_export.json",
                 "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00137",
-                "score": 6,
-                "value": "Throughout Aegis documentation the Hydraulic Power Unit may also be referred to as the Hydraulic Unit or",
-                "attribute": "statement",
-                "evidence_text": "Throughout Aegis documentation the Hydraulic Power Unit may also be referred to as the Hydraulic Unit or",
-                "source_file": "operator_manual.pdf",
-                "source_location": {
-                    "page_number": 1
+                    "key_path": "startup_interlocks.fluid_level_required_band"
                 },
                 "document_revision": null,
                 "effective_date": null,
@@ -80,39 +70,12 @@
     {
         "question_number": 2,
         "question": "What is the current normal operating pressure for the HPU, and under what conditions does that apply?",
-        "status": "evidence_found",
-        "answer": "Relevant evidence was found in the knowledge base. Review the supporting records below before treating them as a confirmed answer.",
+        "status": "answered",
+        "answer": "The current normal HPU discharge pressure is 200 bar on software revision 3.2 and later. For revisions before 3.2, the normal pressure is 180 bar.",
         "evidence": [
             {
-                "fact_id": "F00111",
-                "score": 7,
-                "value": "If the HPU fails to reach normal operating pressure, check the following in order:",
-                "attribute": "statement",
-                "evidence_text": "If the HPU fails to reach normal operating pressure, check the following in order:",
-                "source_file": "maintenance_manual.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00051",
-                "score": 6,
-                "value": "Alongside the sensor change, the normal HPU discharge pressure setpoint is revised from 180 bar to 200 bar.",
-                "attribute": "statement",
-                "evidence_text": "Alongside the sensor change, the normal HPU discharge pressure setpoint is revised from 180 bar to 200 bar.",
-                "source_file": "ECN-1042.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
                 "fact_id": "F00178",
+                "entity_id": "DOC:operator_manual.pdf:PAGE:1",
                 "score": 6,
                 "value": "Normal HPU discharge pressure is 200 bar on software revision 3.2 and later. On revisions prior to 3.2, normal",
                 "attribute": "statement",
@@ -124,47 +87,19 @@
                 "document_revision": null,
                 "effective_date": null,
                 "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00330",
-                "score": 6,
-                "value": "Normal HPU discharge pressure is 180 bar, as measured by pressure sensor PS-04.",
-                "attribute": "statement",
-                "evidence_text": "Normal HPU discharge pressure is 180 bar, as measured by pressure sensor PS-04.",
-                "source_file": "legacy_manual_v1.html",
-                "source_location": {
-                    "paragraph_number": 40
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00452",
-                "score": 6,
-                "value": "Pressure sensor PS-04 replaced by PS-04A. Normal HPU discharge pressure setpoint changed from 180 bar to 200 bar. See ECN-1042.",
-                "attribute": "summary_of_changes",
-                "evidence_text": "Summary of Changes: Pressure sensor PS-04 replaced by PS-04A. Normal HPU discharge pressure setpoint changed from 180 bar to 200 bar. See ECN-1042.",
-                "source_file": "revision_history.xlsx",
-                "source_location": {
-                    "sheet_name": "Revision History",
-                    "cell_reference": "C4"
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
             }
         ]
     },
     {
         "question_number": 3,
         "question": "What does alarm A17 indicate, and what are its possible causes?",
-        "status": "evidence_found",
-        "answer": "Relevant evidence was found in the knowledge base. Review the supporting records below before treating them as a confirmed answer.",
+        "status": "answered",
+        "answer": "Alarm A17 indicates Hydraulic Pressure Low. It is associated with hydraulic pressure below 150 bar. Its documented possible causes are:\n1. IV-21 closed or partially closed.\n2. Low hydraulic fluid.\n3. Pressure sensor signal invalid.\n\nA temporary pressure dip during a valve transition may clear on its own. If A17 persists for more than 10 seconds, execute Shutdown Procedure 4.7.",
         "evidence": [
             {
                 "fact_id": "F00104",
-                "score": 6,
+                "entity_id": "DOC:maintenance_manual.pdf:PAGE:1",
+                "score": 21,
                 "value": "Alarm A17 (Hydraulic Pressure Low) may clear on its own within a few seconds if it was triggered by a transient",
                 "attribute": "statement",
                 "evidence_text": "Alarm A17 (Hydraulic Pressure Low) may clear on its own within a few seconds if it was triggered by a transient",
@@ -177,11 +112,42 @@
                 "extraction_method": "rule_based"
             },
             {
-                "fact_id": "F00279",
-                "score": 6,
-                "value": "* Shutdown Procedure 4.7 applies only when A17 persists beyond 10 seconds. A transient A17 that clears on its own during normal valve",
+                "fact_id": "F00105",
+                "entity_id": "DOC:maintenance_manual.pdf:PAGE:1",
+                "score": 20,
+                "value": "pressure dip during valve transition. If alarm A17 persists for more than 10 seconds, execute Shutdown",
                 "attribute": "statement",
-                "evidence_text": "* Shutdown Procedure 4.7 applies only when A17 persists beyond 10 seconds. A transient A17 that clears on its own during normal valve",
+                "evidence_text": "pressure dip during valve transition. If alarm A17 persists for more than 10 seconds, execute Shutdown",
+                "source_file": "maintenance_manual.pdf",
+                "source_location": {
+                    "page_number": 1
+                },
+                "document_revision": null,
+                "effective_date": null,
+                "extraction_method": "rule_based"
+            },
+            {
+                "fact_id": "F00106",
+                "entity_id": "DOC:maintenance_manual.pdf:PAGE:1",
+                "score": 20,
+                "value": "Procedure 4.7 before investigating further. Do not attempt to clear a persistent A17 by silencing the alarm",
+                "attribute": "statement",
+                "evidence_text": "Procedure 4.7 before investigating further. Do not attempt to clear a persistent A17 by silencing the alarm",
+                "source_file": "maintenance_manual.pdf",
+                "source_location": {
+                    "page_number": 1
+                },
+                "document_revision": null,
+                "effective_date": null,
+                "extraction_method": "rule_based"
+            },
+            {
+                "fact_id": "F00247",
+                "entity_id": "DOC:alarm_reference.pdf:PAGE:1",
+                "score": 16,
+                "value": "Hydraulic pressure",
+                "attribute": "statement",
+                "evidence_text": "Hydraulic pressure",
                 "source_file": "alarm_reference.pdf",
                 "source_location": {
                     "page_number": 1
@@ -191,12 +157,13 @@
                 "extraction_method": "rule_based"
             },
             {
-                "fact_id": "F00072",
-                "score": 5,
-                "value": "Alarm A17 Threshold Reference Correction",
+                "fact_id": "F00248",
+                "entity_id": "DOC:alarm_reference.pdf:PAGE:1",
+                "score": 16,
+                "value": "below 150 bar",
                 "attribute": "statement",
-                "evidence_text": "Alarm A17 Threshold Reference Correction",
-                "source_file": "ECN-1058.pdf",
+                "evidence_text": "below 150 bar",
+                "source_file": "alarm_reference.pdf",
                 "source_location": {
                     "page_number": 1
                 },
@@ -205,12 +172,13 @@
                 "extraction_method": "rule_based"
             },
             {
-                "fact_id": "F00080",
-                "score": 5,
-                "value": "The Alarm Reference (AEG-AL-700) description for Alarm A17 (Hydraulic Pressure Low) referenced the",
+                "fact_id": "F00250",
+                "entity_id": "DOC:alarm_reference.pdf:PAGE:1",
+                "score": 16,
+                "value": "1. IV-21 closed or",
                 "attribute": "statement",
-                "evidence_text": "The Alarm Reference (AEG-AL-700) description for Alarm A17 (Hydraulic Pressure Low) referenced the",
-                "source_file": "ECN-1058.pdf",
+                "evidence_text": "1. IV-21 closed or",
+                "source_file": "alarm_reference.pdf",
                 "source_location": {
                     "page_number": 1
                 },
@@ -219,12 +187,58 @@
                 "extraction_method": "rule_based"
             },
             {
-                "fact_id": "F00081",
-                "score": 5,
-                "value": "pre-ECN-1042 pressure sensor (PS-04) by name. This notice corrects that reference: Alarm A17's low-pressure",
+                "fact_id": "F00251",
+                "entity_id": "DOC:alarm_reference.pdf:PAGE:1",
+                "score": 16,
+                "value": "partially closed",
                 "attribute": "statement",
-                "evidence_text": "pre-ECN-1042 pressure sensor (PS-04) by name. This notice corrects that reference: Alarm A17's low-pressure",
-                "source_file": "ECN-1058.pdf",
+                "evidence_text": "partially closed",
+                "source_file": "alarm_reference.pdf",
+                "source_location": {
+                    "page_number": 1
+                },
+                "document_revision": null,
+                "effective_date": null,
+                "extraction_method": "rule_based"
+            },
+            {
+                "fact_id": "F00252",
+                "entity_id": "DOC:alarm_reference.pdf:PAGE:1",
+                "score": 16,
+                "value": "2. Low hydraulic fluid",
+                "attribute": "statement",
+                "evidence_text": "2. Low hydraulic fluid",
+                "source_file": "alarm_reference.pdf",
+                "source_location": {
+                    "page_number": 1
+                },
+                "document_revision": null,
+                "effective_date": null,
+                "extraction_method": "rule_based"
+            },
+            {
+                "fact_id": "F00253",
+                "entity_id": "DOC:alarm_reference.pdf:PAGE:1",
+                "score": 16,
+                "value": "3. Pressure sensor",
+                "attribute": "statement",
+                "evidence_text": "3. Pressure sensor",
+                "source_file": "alarm_reference.pdf",
+                "source_location": {
+                    "page_number": 1
+                },
+                "document_revision": null,
+                "effective_date": null,
+                "extraction_method": "rule_based"
+            },
+            {
+                "fact_id": "F00254",
+                "entity_id": "DOC:alarm_reference.pdf:PAGE:1",
+                "score": 16,
+                "value": "signal invalid",
+                "attribute": "statement",
+                "evidence_text": "signal invalid",
+                "source_file": "alarm_reference.pdf",
                 "source_location": {
                     "page_number": 1
                 },
@@ -237,25 +251,12 @@
     {
         "question_number": 4,
         "question": "Is PS-04 the same component as PS-04A?",
-        "status": "evidence_found",
-        "answer": "Relevant evidence was found in the knowledge base. Review the supporting records below before treating them as a confirmed answer.",
+        "status": "answered",
+        "answer": "No. PS-04 and PS-04A are different sensor designations. PS-04 is the earlier pressure sensor, and it was superseded by PS-04A effective from software revision 3.2. PS-04 remains installed and supported on units running software revisions before 3.2.",
         "evidence": [
             {
-                "fact_id": "F00029",
-                "score": 6,
-                "value": "discharge pressure transducer described elsewhere as PS-04A (see Component",
-                "attribute": "statement",
-                "evidence_text": "discharge pressure transducer described elsewhere as PS-04A (see Component",
-                "source_file": "wiring_diagram.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
                 "fact_id": "F00156",
+                "entity_id": "DOC:operator_manual.pdf:PAGE:1",
                 "score": 6,
                 "value": "Note: earlier Aegis units shipped with pressure sensor PS-04. As of software revision 3.2, PS-04 is superseded by PS-04A; see",
                 "attribute": "statement",
@@ -270,6 +271,7 @@
             },
             {
                 "fact_id": "F00399",
+                "entity_id": "PS-04",
                 "score": 6,
                 "value": "Superseded by PS-04A effective software rev 3.2. See ECN-1042.",
                 "attribute": "notes",
@@ -284,72 +286,8 @@
                 "extraction_method": "rule_based"
             },
             {
-                "fact_id": "F00409",
-                "score": 6,
-                "value": "NOT related to the HPU discharge circuit. Do not confuse with PS-04 / PS-04A.",
-                "attribute": "notes",
-                "evidence_text": "Notes: NOT related to the HPU discharge circuit. Do not confuse with PS-04 / PS-04A.",
-                "source_file": "component_register.xlsx",
-                "source_location": {
-                    "sheet_name": "Components",
-                    "cell_reference": "F6"
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00040",
-                "score": 5,
-                "value": "Pressure Sensor Replacement (PS-04 → PS-04A) and Operating Pressure Update",
-                "attribute": "statement",
-                "evidence_text": "Pressure Sensor Replacement (PS-04 → PS-04A) and Operating Pressure Update",
-                "source_file": "ECN-1042.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            }
-        ]
-    },
-    {
-        "question_number": 5,
-        "question": "Which document introduced the change from PS-04 to PS-04A?",
-        "status": "evidence_found",
-        "answer": "Relevant evidence was found in the knowledge base. Review the supporting records below before treating them as a confirmed answer.",
-        "evidence": [
-            {
-                "fact_id": "F00333",
-                "score": 6,
-                "value": "This legacy export does not reflect ECN-1042 (PS-04 to PS-04A sensor change and pressure setpoint",
-                "attribute": "statement",
-                "evidence_text": "This legacy export does not reflect ECN-1042 (PS-04 to PS-04A sensor change and pressure setpoint",
-                "source_file": "legacy_manual_v1.html",
-                "source_location": {
-                    "paragraph_number": 43
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00040",
-                "score": 5,
-                "value": "Pressure Sensor Replacement (PS-04 → PS-04A) and Operating Pressure Update",
-                "attribute": "statement",
-                "evidence_text": "Pressure Sensor Replacement (PS-04 → PS-04A) and Operating Pressure Update",
-                "source_file": "ECN-1042.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
                 "fact_id": "F00048",
+                "entity_id": "DOC:ECN-1042.pdf:PAGE:1",
                 "score": 5,
                 "value": "Effective software revision 3.2, pressure sensor PS-04 is replaced by pressure sensor PS-04A at the HPU",
                 "attribute": "statement",
@@ -363,21 +301,8 @@
                 "extraction_method": "rule_based"
             },
             {
-                "fact_id": "F00050",
-                "score": 5,
-                "value": "PS-04; controller firmware must be at revision 3.2 or later to read PS-04A correctly.",
-                "attribute": "statement",
-                "evidence_text": "PS-04; controller firmware must be at revision 3.2 or later to read PS-04A correctly.",
-                "source_file": "ECN-1042.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
                 "fact_id": "F00054",
+                "entity_id": "DOC:ECN-1042.pdf:PAGE:1",
                 "score": 5,
                 "value": "PS-04 remains installed and supported on units running software revisions prior to 3.2. Do not install PS-04A on",
                 "attribute": "statement",
@@ -393,18 +318,19 @@
         ]
     },
     {
-        "question_number": 6,
-        "question": "Which components connect directly to the HCS controller, according to the hydraulic schematic?",
-        "status": "evidence_found",
-        "answer": "Relevant evidence was found in the knowledge base. Review the supporting records below before treating them as a confirmed answer.",
+        "question_number": 5,
+        "question": "Which document introduced the change from PS-04 to PS-04A?",
+        "status": "answered",
+        "answer": "Engineering Change Notice ECN-1042 introduced the replacement of pressure sensor PS-04 with PS-04A, effective from software revision 3.2.",
         "evidence": [
             {
-                "fact_id": "F00004",
+                "fact_id": "F00040",
+                "entity_id": "DOC:ECN-1042.pdf:PAGE:1",
                 "score": 5,
-                "value": "(HCS Controller)",
+                "value": "Pressure Sensor Replacement (PS-04 → PS-04A) and Operating Pressure Update",
                 "attribute": "statement",
-                "evidence_text": "(HCS Controller)",
-                "source_file": "system_diagram_hydraulic.pdf",
+                "evidence_text": "Pressure Sensor Replacement (PS-04 → PS-04A) and Operating Pressure Update",
+                "source_file": "ECN-1042.pdf",
                 "source_location": {
                     "page_number": 1
                 },
@@ -413,56 +339,15 @@
                 "extraction_method": "rule_based"
             },
             {
-                "fact_id": "F00098",
+                "fact_id": "F00048",
+                "entity_id": "DOC:ECN-1042.pdf:PAGE:1",
                 "score": 5,
-                "value": "Do NOT reset the PLC-03 controller while hydraulic pressure is above 50 bar. The controller reset routine",
+                "value": "Effective software revision 3.2, pressure sensor PS-04 is replaced by pressure sensor PS-04A at the HPU",
                 "attribute": "statement",
-                "evidence_text": "Do NOT reset the PLC-03 controller while hydraulic pressure is above 50 bar. The controller reset routine",
-                "source_file": "maintenance_manual.pdf",
+                "evidence_text": "Effective software revision 3.2, pressure sensor PS-04 is replaced by pressure sensor PS-04A at the HPU",
+                "source_file": "ECN-1042.pdf",
                 "source_location": {
                     "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00136",
-                "score": 5,
-                "value": "fluid to the press circuit under the supervision of the HCS Controller (PLC-03).",
-                "attribute": "statement",
-                "evidence_text": "fluid to the press circuit under the supervision of the HCS Controller (PLC-03).",
-                "source_file": "operator_manual.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00154",
-                "score": 5,
-                "value": "HCS Controller",
-                "attribute": "statement",
-                "evidence_text": "HCS Controller",
-                "source_file": "operator_manual.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00189",
-                "score": 5,
-                "value": "Do not reset the PLC-03 controller while hydraulic pressure is above 50 bar. Resetting the controller under",
-                "attribute": "statement",
-                "evidence_text": "Do not reset the PLC-03 controller while hydraulic pressure is above 50 bar. Resetting the controller under",
-                "source_file": "operator_manual.pdf",
-                "source_location": {
-                    "page_number": 2
                 },
                 "document_revision": null,
                 "effective_date": null,
@@ -471,14 +356,53 @@
         ]
     },
     {
+        "question_number": 6,
+        "question": "Which components connect directly to the HCS controller, according to the hydraulic schematic?",
+        "status": "answered",
+        "answer": "According to the hydraulic schematic, IV-21 and PS-04A have direct control/signal connections to the HCS Controller (PLC-03). These relationships were manually interpreted from the schematic's connection lines.",
+        "evidence": [
+            {
+                "fact_id": "F00532",
+                "entity_id": "PS-04A",
+                "score": 13,
+                "value": "PLC-03",
+                "attribute": "control_signal_connection",
+                "evidence_text": "Visible purple connection between PS-04A and PLC-03; legend identifies purple lines as control/signal connections.",
+                "source_file": "system_diagram_hydraulic.pdf",
+                "source_location": {
+                    "page_number": 1
+                },
+                "document_revision": null,
+                "effective_date": null,
+                "extraction_method": "manual"
+            },
+            {
+                "fact_id": "F00533",
+                "entity_id": "PLC-03",
+                "score": 13,
+                "value": "IV-21",
+                "attribute": "control_signal_connection",
+                "evidence_text": "Visible purple connection between PLC-03 and IV-21; legend identifies purple lines as control/signal connections.",
+                "source_file": "system_diagram_hydraulic.pdf",
+                "source_location": {
+                    "page_number": 1
+                },
+                "document_revision": null,
+                "effective_date": null,
+                "extraction_method": "manual"
+            }
+        ]
+    },
+    {
         "question_number": 7,
         "question": "What action is required if alarm A17 persists for more than 10 seconds?",
-        "status": "evidence_found",
-        "answer": "Relevant evidence was found in the knowledge base. Review the supporting records below before treating them as a confirmed answer.",
+        "status": "answered",
+        "answer": "If Alarm A17 persists for more than 10 seconds, execute Shutdown Procedure 4.7 before investigating further. Do not attempt to clear a persistent A17 by simply silencing the alarm.",
         "evidence": [
             {
                 "fact_id": "F00105",
-                "score": 11,
+                "entity_id": "DOC:maintenance_manual.pdf:PAGE:1",
+                "score": 26,
                 "value": "pressure dip during valve transition. If alarm A17 persists for more than 10 seconds, execute Shutdown",
                 "attribute": "statement",
                 "evidence_text": "pressure dip during valve transition. If alarm A17 persists for more than 10 seconds, execute Shutdown",
@@ -491,7 +415,23 @@
                 "extraction_method": "rule_based"
             },
             {
+                "fact_id": "F00106",
+                "entity_id": "DOC:maintenance_manual.pdf:PAGE:1",
+                "score": 20,
+                "value": "Procedure 4.7 before investigating further. Do not attempt to clear a persistent A17 by silencing the alarm",
+                "attribute": "statement",
+                "evidence_text": "Procedure 4.7 before investigating further. Do not attempt to clear a persistent A17 by silencing the alarm",
+                "source_file": "maintenance_manual.pdf",
+                "source_location": {
+                    "page_number": 1
+                },
+                "document_revision": null,
+                "effective_date": null,
+                "extraction_method": "rule_based"
+            },
+            {
                 "fact_id": "F00279",
+                "entity_id": "DOC:alarm_reference.pdf:PAGE:1",
                 "score": 8,
                 "value": "* Shutdown Procedure 4.7 applies only when A17 persists beyond 10 seconds. A transient A17 that clears on its own during normal valve",
                 "attribute": "statement",
@@ -503,60 +443,18 @@
                 "document_revision": null,
                 "effective_date": null,
                 "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00104",
-                "score": 7,
-                "value": "Alarm A17 (Hydraulic Pressure Low) may clear on its own within a few seconds if it was triggered by a transient",
-                "attribute": "statement",
-                "evidence_text": "Alarm A17 (Hydraulic Pressure Low) may clear on its own within a few seconds if it was triggered by a transient",
-                "source_file": "maintenance_manual.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00376",
-                "score": 7,
-                "value": 10,
-                "attribute": "alarms_a17_persistence_before_shutdown_seconds",
-                "evidence_text": "alarms.A17.persistence_before_shutdown_seconds: 10",
-                "source_file": "configuration_export.json",
-                "source_location": {
-                    "key_path": "alarms.A17.persistence_before_shutdown_seconds"
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00419",
-                "score": 6,
-                "value": "See Alarm Reference AEG-AL-700 for thresholds and required actions.",
-                "attribute": "notes",
-                "evidence_text": "Notes: See Alarm Reference AEG-AL-700 for thresholds and required actions.",
-                "source_file": "component_register.xlsx",
-                "source_location": {
-                    "sheet_name": "Components",
-                    "cell_reference": "F8"
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
             }
         ]
     },
     {
         "question_number": 8,
         "question": "Under what circumstances must the controller not be reset?",
-        "status": "evidence_found",
-        "answer": "Relevant evidence was found in the knowledge base. Review the supporting records below before treating them as a confirmed answer.",
+        "status": "answered",
+        "answer": "PLC-03 must not be reset while hydraulic pressure is above 50 bar. Reset is permitted only at 50 bar or below, subject to the documented procedure.",
         "evidence": [
             {
                 "fact_id": "F00189",
+                "entity_id": "DOC:operator_manual.pdf:PAGE:2",
                 "score": 4,
                 "value": "Do not reset the PLC-03 controller while hydraulic pressure is above 50 bar. Resetting the controller under",
                 "attribute": "statement",
@@ -571,52 +469,11 @@
             },
             {
                 "fact_id": "F00098",
+                "entity_id": "DOC:maintenance_manual.pdf:PAGE:1",
                 "score": 3,
                 "value": "Do NOT reset the PLC-03 controller while hydraulic pressure is above 50 bar. The controller reset routine",
                 "attribute": "statement",
                 "evidence_text": "Do NOT reset the PLC-03 controller while hydraulic pressure is above 50 bar. The controller reset routine",
-                "source_file": "maintenance_manual.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00050",
-                "score": 2,
-                "value": "PS-04; controller firmware must be at revision 3.2 or later to read PS-04A correctly.",
-                "attribute": "statement",
-                "evidence_text": "PS-04; controller firmware must be at revision 3.2 or later to read PS-04A correctly.",
-                "source_file": "ECN-1042.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00097",
-                "score": 2,
-                "value": "3. Controller Reset Conditions",
-                "attribute": "statement",
-                "evidence_text": "3. Controller Reset Conditions",
-                "source_file": "maintenance_manual.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00101",
-                "score": 2,
-                "value": "Controller reset is only permitted when pressure, as reported by the active pressure sensor (PS-04 on revisions",
-                "attribute": "statement",
-                "evidence_text": "Controller reset is only permitted when pressure, as reported by the active pressure sensor (PS-04 on revisions",
                 "source_file": "maintenance_manual.pdf",
                 "source_location": {
                     "page_number": 1
@@ -630,26 +487,13 @@
     {
         "question_number": 9,
         "question": "What was the operating pressure threshold before software revision 3.2, and what changed it?",
-        "status": "evidence_found",
-        "answer": "Relevant evidence was found in the knowledge base. Review the supporting records below before treating them as a confirmed answer.",
+        "status": "answered",
+        "answer": "Before software revision 3.2, the normal HPU discharge pressure setpoint was 180 bar. Engineering Change Notice ECN-1042 introduced the replacement of PS-04 with PS-04A and changed the setpoint from 180 bar to 200 bar.",
         "evidence": [
             {
-                "fact_id": "F00524",
-                "score": 5,
-                "value": "consistent with the software revision 3.2 operating pressure setpoint",
-                "attribute": "statement",
-                "evidence_text": "consistent with the software revision 3.2 operating pressure setpoint",
-                "source_file": "scanned_appendix_calibration.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "ocr"
-            },
-            {
                 "fact_id": "F00048",
-                "score": 4,
+                "entity_id": "DOC:ECN-1042.pdf:PAGE:1",
+                "score": 19,
                 "value": "Effective software revision 3.2, pressure sensor PS-04 is replaced by pressure sensor PS-04A at the HPU",
                 "attribute": "statement",
                 "evidence_text": "Effective software revision 3.2, pressure sensor PS-04 is replaced by pressure sensor PS-04A at the HPU",
@@ -662,40 +506,44 @@
                 "extraction_method": "rule_based"
             },
             {
-                "fact_id": "F00156",
-                "score": 4,
-                "value": "Note: earlier Aegis units shipped with pressure sensor PS-04. As of software revision 3.2, PS-04 is superseded by PS-04A; see",
-                "attribute": "statement",
-                "evidence_text": "Note: earlier Aegis units shipped with pressure sensor PS-04. As of software revision 3.2, PS-04 is superseded by PS-04A; see",
-                "source_file": "operator_manual.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00176",
-                "score": 4,
-                "value": "for software revision 3.2 and later; see ECN-1042 for the pressure change history.",
-                "attribute": "statement",
-                "evidence_text": "for software revision 3.2 and later; see ECN-1042 for the pressure change history.",
-                "source_file": "operator_manual.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
                 "fact_id": "F00178",
-                "score": 4,
+                "entity_id": "DOC:operator_manual.pdf:PAGE:1",
+                "score": 19,
                 "value": "Normal HPU discharge pressure is 200 bar on software revision 3.2 and later. On revisions prior to 3.2, normal",
                 "attribute": "statement",
                 "evidence_text": "Normal HPU discharge pressure is 200 bar on software revision 3.2 and later. On revisions prior to 3.2, normal",
                 "source_file": "operator_manual.pdf",
+                "source_location": {
+                    "page_number": 1
+                },
+                "document_revision": null,
+                "effective_date": null,
+                "extraction_method": "rule_based"
+            },
+            {
+                "fact_id": "F00452",
+                "entity_id": "REV:3.2",
+                "score": 19,
+                "value": "Pressure sensor PS-04 replaced by PS-04A. Normal HPU discharge pressure setpoint changed from 180 bar to 200 bar. See ECN-1042.",
+                "attribute": "summary_of_changes",
+                "evidence_text": "Summary of Changes: Pressure sensor PS-04 replaced by PS-04A. Normal HPU discharge pressure setpoint changed from 180 bar to 200 bar. See ECN-1042.",
+                "source_file": "revision_history.xlsx",
+                "source_location": {
+                    "sheet_name": "Revision History",
+                    "cell_reference": "C4"
+                },
+                "document_revision": null,
+                "effective_date": null,
+                "extraction_method": "rule_based"
+            },
+            {
+                "fact_id": "F00051",
+                "entity_id": "DOC:ECN-1042.pdf:PAGE:1",
+                "score": 16,
+                "value": "Alongside the sensor change, the normal HPU discharge pressure setpoint is revised from 180 bar to 200 bar.",
+                "attribute": "statement",
+                "evidence_text": "Alongside the sensor change, the normal HPU discharge pressure setpoint is revised from 180 bar to 200 bar.",
+                "source_file": "ECN-1042.pdf",
                 "source_location": {
                     "page_number": 1
                 },
@@ -708,12 +556,13 @@
     {
         "question_number": 10,
         "question": "Which alarm is associated with a pressure sensor reading below 150 bar?",
-        "status": "evidence_found",
-        "answer": "Relevant evidence was found in the knowledge base. Review the supporting records below before treating them as a confirmed answer.",
+        "status": "answered",
+        "answer": "Alarm A17 (Hydraulic Pressure Low) is associated with hydraulic pressure below 150 bar.",
         "evidence": [
             {
                 "fact_id": "F00248",
-                "score": 4,
+                "entity_id": "DOC:alarm_reference.pdf:PAGE:1",
+                "score": 19,
                 "value": "below 150 bar",
                 "attribute": "statement",
                 "evidence_text": "below 150 bar",
@@ -726,26 +575,13 @@
                 "extraction_method": "rule_based"
             },
             {
-                "fact_id": "F00370",
-                "score": 4,
-                "value": 150,
-                "attribute": "sensors_sensor_ps04a_alarm_low_bar",
-                "evidence_text": "sensors.sensor_ps04a_alarm_low_bar: 150",
-                "source_file": "configuration_export.json",
-                "source_location": {
-                    "key_path": "sensors.sensor_ps04a_alarm_low_bar"
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00051",
-                "score": 3,
-                "value": "Alongside the sensor change, the normal HPU discharge pressure setpoint is revised from 180 bar to 200 bar.",
+                "fact_id": "F00247",
+                "entity_id": "DOC:alarm_reference.pdf:PAGE:1",
+                "score": 17,
+                "value": "Hydraulic pressure",
                 "attribute": "statement",
-                "evidence_text": "Alongside the sensor change, the normal HPU discharge pressure setpoint is revised from 180 bar to 200 bar.",
-                "source_file": "ECN-1042.pdf",
+                "evidence_text": "Hydraulic pressure",
+                "source_file": "alarm_reference.pdf",
                 "source_location": {
                     "page_number": 1
                 },
@@ -754,26 +590,13 @@
                 "extraction_method": "rule_based"
             },
             {
-                "fact_id": "F00081",
-                "score": 3,
-                "value": "pre-ECN-1042 pressure sensor (PS-04) by name. This notice corrects that reference: Alarm A17's low-pressure",
+                "fact_id": "F00246",
+                "entity_id": "DOC:alarm_reference.pdf:PAGE:1",
+                "score": 16,
+                "value": "A17",
                 "attribute": "statement",
-                "evidence_text": "pre-ECN-1042 pressure sensor (PS-04) by name. This notice corrects that reference: Alarm A17's low-pressure",
-                "source_file": "ECN-1058.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00117",
-                "score": 3,
-                "value": "Pressure sensor (PS-04 / PS-04A) signal is invalid or out of calibration — see Alarm A19 in the Alarm",
-                "attribute": "statement",
-                "evidence_text": "Pressure sensor (PS-04 / PS-04A) signal is invalid or out of calibration — see Alarm A19 in the Alarm",
-                "source_file": "maintenance_manual.pdf",
+                "evidence_text": "A17",
+                "source_file": "alarm_reference.pdf",
                 "source_location": {
                     "page_number": 1
                 },
@@ -786,76 +609,20 @@
     {
         "question_number": 11,
         "question": "According to the component register, what is the location of the isolation valve IV-21?",
-        "status": "evidence_found",
-        "answer": "Relevant evidence was found in the knowledge base. Review the supporting records below before treating them as a confirmed answer.",
+        "status": "answered",
+        "answer": "According to the Component Register, isolation valve IV-21 is located in the Hydraulic Module.",
         "evidence": [
             {
-                "fact_id": "F00390",
-                "score": 7,
-                "value": "Isolation Valve 21",
-                "attribute": "common_name",
-                "evidence_text": "Common Name: Isolation Valve 21",
+                "fact_id": "F00392",
+                "entity_id": "IV-21",
+                "score": 21,
+                "value": "Hydraulic Module",
+                "attribute": "location",
+                "evidence_text": "Location: Hydraulic Module",
                 "source_file": "component_register.xlsx",
                 "source_location": {
                     "sheet_name": "Components",
-                    "cell_reference": "B3"
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00391",
-                "score": 7,
-                "value": "Isolation Valve; IV21",
-                "attribute": "known_aliases",
-                "evidence_text": "Known Aliases: Isolation Valve; IV21",
-                "source_file": "component_register.xlsx",
-                "source_location": {
-                    "sheet_name": "Components",
-                    "cell_reference": "C3"
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00100",
-                "score": 6,
-                "value": "actuation of Isolation Valve IV-21.",
-                "attribute": "statement",
-                "evidence_text": "actuation of Isolation Valve IV-21.",
-                "source_file": "maintenance_manual.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00113",
-                "score": 6,
-                "value": "Isolation valve IV-21 is closed or partially closed.",
-                "attribute": "statement",
-                "evidence_text": "Isolation valve IV-21 is closed or partially closed.",
-                "source_file": "maintenance_manual.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00164",
-                "score": 6,
-                "value": "Isolation valve IV-21 is OPEN.",
-                "attribute": "statement",
-                "evidence_text": "Isolation valve IV-21 is OPEN.",
-                "source_file": "operator_manual.pdf",
-                "source_location": {
-                    "page_number": 1
+                    "cell_reference": "D3"
                 },
                 "document_revision": null,
                 "effective_date": null,
@@ -866,26 +633,13 @@
     {
         "question_number": 12,
         "question": "Does the training slide deck introduce any component or alarm not found in the manuals?",
-        "status": "evidence_found",
-        "answer": "Relevant evidence was found in the knowledge base. Review the supporting records below before treating them as a confirmed answer.",
+        "status": "answered",
+        "answer": "The training slide excerpt identifies an Auxiliary Reservoir as a Line 4/5-specific configuration detail that is not covered in the standard Operator Manual. The available evidence does not establish that the slides introduce a new alarm.",
         "evidence": [
             {
-                "fact_id": "F00347",
-                "score": 3,
-                "value": "Note: this revision of the glossary does not yet include an entry for “HP unit” (used informally in the Operator Manual and training materials) or for the superseded sensor “PS-04”. Readers should not assume a term's absence here means it refers to something different from a listed term — cross-check against the Component Register.",
-                "attribute": "statement",
-                "evidence_text": "Note: this revision of the glossary does not yet include an entry for “HP unit” (used informally in the Operator Manual and training materials) or for the superseded sensor “PS-04”. Readers should not assume a term's absence here means it refers to something different from a listed term — cross-check against the Component Register.",
-                "source_file": "terminology_glossary.docx",
-                "source_location": {
-                    "paragraph_number": 4
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
                 "fact_id": "F00350",
-                "score": 3,
+                "entity_id": "DOC:training_slide_excerpt.pptx:SLIDE:1",
+                "score": 18,
                 "value": "Training Excerpt — Slides 4–6 of the full deck",
                 "attribute": "statement",
                 "evidence_text": "Training Excerpt — Slides 4–6 of the full deck",
@@ -899,7 +653,8 @@
             },
             {
                 "fact_id": "F00356",
-                "score": 3,
+                "entity_id": "DOC:training_slide_excerpt.pptx:SLIDE:2",
+                "score": 18,
                 "value": "Note: “Auxiliary Reservoir” is a Line 4/5-specific configuration detail and is not covered in the standard Operator Manual.",
                 "attribute": "statement",
                 "evidence_text": "Note: “Auxiliary Reservoir” is a Line 4/5-specific configuration detail and is not covered in the standard Operator Manual.",
@@ -913,7 +668,8 @@
             },
             {
                 "fact_id": "F00359",
-                "score": 3,
+                "entity_id": "DOC:training_slide_excerpt.pptx:SLIDE:3",
+                "score": 18,
                 "value": "Full startup and shutdown procedures are in the Operator Manual (AEG-OM-700) — this slide is a quick memory aid only, not a replacement procedure.",
                 "attribute": "statement",
                 "evidence_text": "Full startup and shutdown procedures are in the Operator Manual (AEG-OM-700) — this slide is a quick memory aid only, not a replacement procedure.",
@@ -924,139 +680,89 @@
                 "document_revision": null,
                 "effective_date": null,
                 "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00031",
-                "score": 2,
-                "value": "not repeat the AEG-CR-700 component ID.",
-                "attribute": "statement",
-                "evidence_text": "not repeat the AEG-CR-700 component ID.",
-                "source_file": "wiring_diagram.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
             }
         ]
     },
     {
         "question_number": 13,
         "question": "What sensor ID appears on the diagnostics screenshot, and does it match a known component?",
-        "status": "evidence_found",
-        "answer": "Relevant evidence was found in the knowledge base. Review the supporting records below before treating them as a confirmed answer.",
+        "status": "answered",
+        "answer": "The diagnostics screenshot displays the tag 'P.S.04-A'. After normalizing punctuation, the identifier corresponds to PS04A, which matches the Component Register alias PS04A for Pressure Sensor 04A. Therefore, it matches the known component PS-04A.",
         "evidence": [
             {
-                "fact_id": "F00347",
-                "score": 3,
-                "value": "Note: this revision of the glossary does not yet include an entry for “HP unit” (used informally in the Operator Manual and training materials) or for the superseded sensor “PS-04”. Readers should not assume a term's absence here means it refers to something different from a listed term — cross-check against the Component Register.",
-                "attribute": "statement",
-                "evidence_text": "Note: this revision of the glossary does not yet include an entry for “HP unit” (used informally in the Operator Manual and training materials) or for the superseded sensor “PS-04”. Readers should not assume a term's absence here means it refers to something different from a listed term — cross-check against the Component Register.",
-                "source_file": "terminology_glossary.docx",
-                "source_location": {
-                    "paragraph_number": 4
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00396",
-                "score": 3,
-                "value": "PRESSURE SENSOR 04; P04; PS04",
-                "attribute": "known_aliases",
-                "evidence_text": "Known Aliases: PRESSURE SENSOR 04; P04; PS04",
+                "fact_id": "F00400",
+                "entity_id": "PS-04A",
+                "score": 17,
+                "value": "Pressure Sensor 04A",
+                "attribute": "common_name",
+                "evidence_text": "Common Name: Pressure Sensor 04A",
                 "source_file": "component_register.xlsx",
                 "source_location": {
                     "sheet_name": "Components",
-                    "cell_reference": "C4"
+                    "cell_reference": "B5"
                 },
                 "document_revision": null,
                 "effective_date": null,
                 "extraction_method": "rule_based"
             },
             {
-                "fact_id": "F00031",
-                "score": 2,
-                "value": "not repeat the AEG-CR-700 component ID.",
-                "attribute": "statement",
-                "evidence_text": "not repeat the AEG-CR-700 component ID.",
-                "source_file": "wiring_diagram.pdf",
+                "fact_id": "F00401",
+                "entity_id": "PS-04A",
+                "score": 17,
+                "value": "P04A; PS04A",
+                "attribute": "known_aliases",
+                "evidence_text": "Known Aliases: P04A; PS04A",
+                "source_file": "component_register.xlsx",
                 "source_location": {
-                    "page_number": 1
+                    "sheet_name": "Components",
+                    "cell_reference": "C5"
                 },
                 "document_revision": null,
                 "effective_date": null,
                 "extraction_method": "rule_based"
             },
             {
-                "fact_id": "F00338",
-                "score": 2,
-                "value": "Went out to look at the Line 4 HP unit again, still occasionally throwing the low pressure light even though it doesn't seem to actually be low. Talked to the shift lead, he said it's been doing this on and off since the sensor got swapped out.",
+                "fact_id": "F00510",
+                "entity_id": "IMAGE:screen_03_diagnostics.png",
+                "score": 16,
+                "value": "Note: this screen displays the sensor tag as printed on the physical unit label.",
                 "attribute": "statement",
-                "evidence_text": "Went out to look at the Line 4 HP unit again, still occasionally throwing the low pressure light even though it doesn't seem to actually be low. Talked to the shift lead, he said it's been doing this on and off since the sensor got swapped out.",
-                "source_file": "site_survey_notes.docx",
+                "evidence_text": "Note: this screen displays the sensor tag as printed on the physical unit label.",
+                "source_file": "screen_03_diagnostics.png",
                 "source_location": {
-                    "paragraph_number": 3
+                    "image_region": "full image; OCR text"
                 },
                 "document_revision": null,
                 "effective_date": null,
-                "extraction_method": "rule_based"
+                "extraction_method": "ocr"
             },
             {
-                "fact_id": "F00339",
-                "score": 2,
-                "value": "Checked the gauge on the local panel and it read about 175 bar during a normal run, not 180 like the manual says it should be. Could be the gauge is a little off, didn't have a calibrated reference on me. Didn't check against the HMI diagnostics screen this time.",
+                "fact_id": "F00502",
+                "entity_id": "IMAGE:screen_03_diagnostics.png",
+                "score": 15,
+                "value": "Tag P.S.04-A",
                 "attribute": "statement",
-                "evidence_text": "Checked the gauge on the local panel and it read about 175 bar during a normal run, not 180 like the manual says it should be. Could be the gauge is a little off, didn't have a calibrated reference on me. Didn't check against the HMI diagnostics screen this time.",
-                "source_file": "site_survey_notes.docx",
+                "evidence_text": "Tag P.S.04-A",
+                "source_file": "screen_03_diagnostics.png",
                 "source_location": {
-                    "paragraph_number": 4
+                    "image_region": "full image; OCR text"
                 },
                 "document_revision": null,
                 "effective_date": null,
-                "extraction_method": "rule_based"
+                "extraction_method": "ocr"
             }
         ]
     },
     {
         "question_number": 14,
         "question": "Per the revision history, when did software revision 3.2 take effect, and what changed alongside it?",
-        "status": "evidence_found",
-        "answer": "Relevant evidence was found in the knowledge base. Review the supporting records below before treating them as a confirmed answer.",
+        "status": "answered",
+        "answer": "The Revision History records the release date of software revision 3.2 as 30 September 2025. It records the replacement of pressure sensor PS-04 with PS-04A and the change in normal HPU discharge pressure setpoint from 180 bar to 200 bar. The available revision history does not separately specify the effective date.",
         "evidence": [
             {
-                "fact_id": "F00176",
-                "score": 4,
-                "value": "for software revision 3.2 and later; see ECN-1042 for the pressure change history.",
-                "attribute": "statement",
-                "evidence_text": "for software revision 3.2 and later; see ECN-1042 for the pressure change history.",
-                "source_file": "operator_manual.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00042",
-                "score": 3,
-                "value": "Software Revision 3.2",
-                "attribute": "statement",
-                "evidence_text": "Software Revision 3.2",
-                "source_file": "ECN-1042.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
                 "fact_id": "F00048",
-                "score": 3,
+                "entity_id": "DOC:ECN-1042.pdf:PAGE:1",
+                "score": 18,
                 "value": "Effective software revision 3.2, pressure sensor PS-04 is replaced by pressure sensor PS-04A at the HPU",
                 "attribute": "statement",
                 "evidence_text": "Effective software revision 3.2, pressure sensor PS-04 is replaced by pressure sensor PS-04A at the HPU",
@@ -1069,26 +775,45 @@
                 "extraction_method": "rule_based"
             },
             {
-                "fact_id": "F00132",
-                "score": 3,
-                "value": "Document AEG-OM-700   |   Revision 4   |   Applies to software revision 3.2 and later",
-                "attribute": "statement",
-                "evidence_text": "Document AEG-OM-700   |   Revision 4   |   Applies to software revision 3.2 and later",
-                "source_file": "operator_manual.pdf",
+                "fact_id": "F00452",
+                "entity_id": "REV:3.2",
+                "score": 18,
+                "value": "Pressure sensor PS-04 replaced by PS-04A. Normal HPU discharge pressure setpoint changed from 180 bar to 200 bar. See ECN-1042.",
+                "attribute": "summary_of_changes",
+                "evidence_text": "Summary of Changes: Pressure sensor PS-04 replaced by PS-04A. Normal HPU discharge pressure setpoint changed from 180 bar to 200 bar. See ECN-1042.",
+                "source_file": "revision_history.xlsx",
                 "source_location": {
-                    "page_number": 1
+                    "sheet_name": "Revision History",
+                    "cell_reference": "C4"
                 },
                 "document_revision": null,
                 "effective_date": null,
                 "extraction_method": "rule_based"
             },
             {
-                "fact_id": "F00156",
-                "score": 3,
-                "value": "Note: earlier Aegis units shipped with pressure sensor PS-04. As of software revision 3.2, PS-04 is superseded by PS-04A; see",
+                "fact_id": "F00451",
+                "entity_id": "REV:3.2",
+                "score": 17,
+                "value": "2025-09-30",
+                "attribute": "release_date",
+                "evidence_text": "Release Date: 2025-09-30",
+                "source_file": "revision_history.xlsx",
+                "source_location": {
+                    "sheet_name": "Revision History",
+                    "cell_reference": "B4"
+                },
+                "document_revision": null,
+                "effective_date": null,
+                "extraction_method": "rule_based"
+            },
+            {
+                "fact_id": "F00051",
+                "entity_id": "DOC:ECN-1042.pdf:PAGE:1",
+                "score": 16,
+                "value": "Alongside the sensor change, the normal HPU discharge pressure setpoint is revised from 180 bar to 200 bar.",
                 "attribute": "statement",
-                "evidence_text": "Note: earlier Aegis units shipped with pressure sensor PS-04. As of software revision 3.2, PS-04 is superseded by PS-04A; see",
-                "source_file": "operator_manual.pdf",
+                "evidence_text": "Alongside the sensor change, the normal HPU discharge pressure setpoint is revised from 180 bar to 200 bar.",
+                "source_file": "ECN-1042.pdf",
                 "source_location": {
                     "page_number": 1
                 },
@@ -1101,12 +826,13 @@
     {
         "question_number": 15,
         "question": "What does sensor_ps04a_threshold_bar in the configuration export correspond to in the operator manual's terminology?",
-        "status": "evidence_found",
-        "answer": "Relevant evidence was found in the knowledge base. Review the supporting records below before treating them as a confirmed answer.",
+        "status": "answered",
+        "answer": "The configuration value sensor_ps04a_threshold_bar of 200 corresponds to the normal HPU discharge pressure setpoint in the Operator Manual. It applies from firmware revision 3.2 onward.",
         "evidence": [
             {
                 "fact_id": "F00369",
-                "score": 8,
+                "entity_id": "JSON:sensors",
+                "score": 23,
                 "value": 200,
                 "attribute": "sensors_sensor_ps04a_threshold_bar",
                 "evidence_text": "sensors.sensor_ps04a_threshold_bar: 200",
@@ -1120,7 +846,8 @@
             },
             {
                 "fact_id": "F00382",
-                "score": 8,
+                "entity_id": "JSON:revision_applicability.sensor_ps04a_threshold_bar",
+                "score": 23,
                 "value": "3.2",
                 "attribute": "revision_applicability_sensor_ps04a_threshold_bar_applies_from_firmware",
                 "evidence_text": "revision_applicability.sensor_ps04a_threshold_bar.applies_from_firmware: 3.2",
@@ -1133,42 +860,15 @@
                 "extraction_method": "rule_based"
             },
             {
-                "fact_id": "F00370",
-                "score": 7,
-                "value": 150,
-                "attribute": "sensors_sensor_ps04a_alarm_low_bar",
-                "evidence_text": "sensors.sensor_ps04a_alarm_low_bar: 150",
-                "source_file": "configuration_export.json",
-                "source_location": {
-                    "key_path": "sensors.sensor_ps04a_alarm_low_bar"
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00371",
-                "score": 7,
-                "value": 220,
-                "attribute": "sensors_sensor_ps04a_alarm_high_bar",
-                "evidence_text": "sensors.sensor_ps04a_alarm_high_bar: 220",
-                "source_file": "configuration_export.json",
-                "source_location": {
-                    "key_path": "sensors.sensor_ps04a_alarm_high_bar"
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00333",
-                "score": 6,
-                "value": "This legacy export does not reflect ECN-1042 (PS-04 to PS-04A sensor change and pressure setpoint",
+                "fact_id": "F00178",
+                "entity_id": "DOC:operator_manual.pdf:PAGE:1",
+                "score": 17,
+                "value": "Normal HPU discharge pressure is 200 bar on software revision 3.2 and later. On revisions prior to 3.2, normal",
                 "attribute": "statement",
-                "evidence_text": "This legacy export does not reflect ECN-1042 (PS-04 to PS-04A sensor change and pressure setpoint",
-                "source_file": "legacy_manual_v1.html",
+                "evidence_text": "Normal HPU discharge pressure is 200 bar on software revision 3.2 and later. On revisions prior to 3.2, normal",
+                "source_file": "operator_manual.pdf",
                 "source_location": {
-                    "paragraph_number": 43
+                    "page_number": 1
                 },
                 "document_revision": null,
                 "effective_date": null,
@@ -1179,12 +879,13 @@
     {
         "question_number": 16,
         "question": "Does the 200 bar threshold apply to all Aegis HCS units, or only some?",
-        "status": "evidence_found",
-        "answer": "Relevant evidence was found in the knowledge base. Review the supporting records below before treating them as a confirmed answer.",
+        "status": "answered",
+        "answer": "The 200 bar threshold does not apply to all Aegis HCS units. It applies to units running software/firmware revision 3.2 or later with PS-04A installed. Earlier units retain PS-04 and the 180 bar normal pressure setpoint.",
         "evidence": [
             {
                 "fact_id": "F00369",
-                "score": 3,
+                "entity_id": "JSON:sensors",
+                "score": 18,
                 "value": 200,
                 "attribute": "sensors_sensor_ps04a_threshold_bar",
                 "evidence_text": "sensors.sensor_ps04a_threshold_bar: 200",
@@ -1197,12 +898,13 @@
                 "extraction_method": "rule_based"
             },
             {
-                "fact_id": "F00001",
-                "score": 2,
-                "value": "Aegis Series-7 HCS — Hydraulic Schematic (AEG-DWG-H01)",
+                "fact_id": "F00178",
+                "entity_id": "DOC:operator_manual.pdf:PAGE:1",
+                "score": 17,
+                "value": "Normal HPU discharge pressure is 200 bar on software revision 3.2 and later. On revisions prior to 3.2, normal",
                 "attribute": "statement",
-                "evidence_text": "Aegis Series-7 HCS — Hydraulic Schematic (AEG-DWG-H01)",
-                "source_file": "system_diagram_hydraulic.pdf",
+                "evidence_text": "Normal HPU discharge pressure is 200 bar on software revision 3.2 and later. On revisions prior to 3.2, normal",
+                "source_file": "operator_manual.pdf",
                 "source_location": {
                     "page_number": 1
                 },
@@ -1211,25 +913,27 @@
                 "extraction_method": "rule_based"
             },
             {
-                "fact_id": "F00016",
-                "score": 2,
-                "value": "Aegis Series-7 HCS — Instrumentation Wiring Diagram (AEG-DWG-W03)",
-                "attribute": "statement",
-                "evidence_text": "Aegis Series-7 HCS — Instrumentation Wiring Diagram (AEG-DWG-W03)",
-                "source_file": "wiring_diagram.pdf",
+                "fact_id": "F00382",
+                "entity_id": "JSON:revision_applicability.sensor_ps04a_threshold_bar",
+                "score": 17,
+                "value": "3.2",
+                "attribute": "revision_applicability_sensor_ps04a_threshold_bar_applies_from_firmware",
+                "evidence_text": "revision_applicability.sensor_ps04a_threshold_bar.applies_from_firmware: 3.2",
+                "source_file": "configuration_export.json",
                 "source_location": {
-                    "page_number": 1
+                    "key_path": "revision_applicability.sensor_ps04a_threshold_bar.applies_from_firmware"
                 },
                 "document_revision": null,
                 "effective_date": null,
                 "extraction_method": "rule_based"
             },
             {
-                "fact_id": "F00051",
-                "score": 2,
-                "value": "Alongside the sensor change, the normal HPU discharge pressure setpoint is revised from 180 bar to 200 bar.",
+                "fact_id": "F00054",
+                "entity_id": "DOC:ECN-1042.pdf:PAGE:1",
+                "score": 16,
+                "value": "PS-04 remains installed and supported on units running software revisions prior to 3.2. Do not install PS-04A on",
                 "attribute": "statement",
-                "evidence_text": "Alongside the sensor change, the normal HPU discharge pressure setpoint is revised from 180 bar to 200 bar.",
+                "evidence_text": "PS-04 remains installed and supported on units running software revisions prior to 3.2. Do not install PS-04A on",
                 "source_file": "ECN-1042.pdf",
                 "source_location": {
                     "page_number": 1
@@ -1239,11 +943,12 @@
                 "extraction_method": "rule_based"
             },
             {
-                "fact_id": "F00062",
-                "score": 2,
-                "value": "have been updated to reflect PS-04A and the 200 bar setpoint. See also ECN-1058 for a related alarm",
+                "fact_id": "F00050",
+                "entity_id": "DOC:ECN-1042.pdf:PAGE:1",
+                "score": 15,
+                "value": "PS-04; controller firmware must be at revision 3.2 or later to read PS-04A correctly.",
                 "attribute": "statement",
-                "evidence_text": "have been updated to reflect PS-04A and the 200 bar setpoint. See also ECN-1058 for a related alarm",
+                "evidence_text": "PS-04; controller firmware must be at revision 3.2 or later to read PS-04A correctly.",
                 "source_file": "ECN-1042.pdf",
                 "source_location": {
                     "page_number": 1
@@ -1257,54 +962,13 @@
     {
         "question_number": 17,
         "question": "Is PS-04 the same as PS-40?",
-        "status": "evidence_found",
-        "answer": "Relevant evidence was found in the knowledge base. Review the supporting records below before treating them as a confirmed answer.",
+        "status": "answered",
+        "answer": "No. PS-04 and PS-40 are different components. The Component Register identifies PS-40 as Pressure Sensor 40, located in the Coolant Loop, Skid B. It explicitly states that PS-40 is not related to the HPU discharge circuit and should not be confused with PS-04 or PS-04A.",
         "evidence": [
             {
-                "fact_id": "F00101",
-                "score": 5,
-                "value": "Controller reset is only permitted when pressure, as reported by the active pressure sensor (PS-04 on revisions",
-                "attribute": "statement",
-                "evidence_text": "Controller reset is only permitted when pressure, as reported by the active pressure sensor (PS-04 on revisions",
-                "source_file": "maintenance_manual.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00156",
-                "score": 5,
-                "value": "Note: earlier Aegis units shipped with pressure sensor PS-04. As of software revision 3.2, PS-04 is superseded by PS-04A; see",
-                "attribute": "statement",
-                "evidence_text": "Note: earlier Aegis units shipped with pressure sensor PS-04. As of software revision 3.2, PS-04 is superseded by PS-04A; see",
-                "source_file": "operator_manual.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00330",
-                "score": 5,
-                "value": "Normal HPU discharge pressure is 180 bar, as measured by pressure sensor PS-04.",
-                "attribute": "statement",
-                "evidence_text": "Normal HPU discharge pressure is 180 bar, as measured by pressure sensor PS-04.",
-                "source_file": "legacy_manual_v1.html",
-                "source_location": {
-                    "paragraph_number": 40
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
                 "fact_id": "F00409",
-                "score": 5,
+                "entity_id": "PS-40",
+                "score": 20,
                 "value": "NOT related to the HPU discharge circuit. Do not confuse with PS-04 / PS-04A.",
                 "attribute": "notes",
                 "evidence_text": "Notes: NOT related to the HPU discharge circuit. Do not confuse with PS-04 / PS-04A.",
@@ -1318,14 +982,64 @@
                 "extraction_method": "rule_based"
             },
             {
-                "fact_id": "F00040",
-                "score": 4,
-                "value": "Pressure Sensor Replacement (PS-04 → PS-04A) and Operating Pressure Update",
-                "attribute": "statement",
-                "evidence_text": "Pressure Sensor Replacement (PS-04 → PS-04A) and Operating Pressure Update",
-                "source_file": "ECN-1042.pdf",
+                "fact_id": "F00396",
+                "entity_id": "PS-04",
+                "score": 19,
+                "value": "PRESSURE SENSOR 04; P04; PS04",
+                "attribute": "known_aliases",
+                "evidence_text": "Known Aliases: PRESSURE SENSOR 04; P04; PS04",
+                "source_file": "component_register.xlsx",
                 "source_location": {
-                    "page_number": 1
+                    "sheet_name": "Components",
+                    "cell_reference": "C4"
+                },
+                "document_revision": null,
+                "effective_date": null,
+                "extraction_method": "rule_based"
+            },
+            {
+                "fact_id": "F00405",
+                "entity_id": "PS-40",
+                "score": 19,
+                "value": "Pressure Sensor 40",
+                "attribute": "common_name",
+                "evidence_text": "Common Name: Pressure Sensor 40",
+                "source_file": "component_register.xlsx",
+                "source_location": {
+                    "sheet_name": "Components",
+                    "cell_reference": "B6"
+                },
+                "document_revision": null,
+                "effective_date": null,
+                "extraction_method": "rule_based"
+            },
+            {
+                "fact_id": "F00406",
+                "entity_id": "PS-40",
+                "score": 19,
+                "value": "P40; PS40",
+                "attribute": "known_aliases",
+                "evidence_text": "Known Aliases: P40; PS40",
+                "source_file": "component_register.xlsx",
+                "source_location": {
+                    "sheet_name": "Components",
+                    "cell_reference": "C6"
+                },
+                "document_revision": null,
+                "effective_date": null,
+                "extraction_method": "rule_based"
+            },
+            {
+                "fact_id": "F00407",
+                "entity_id": "PS-40",
+                "score": 19,
+                "value": "Coolant Loop, Skid B",
+                "attribute": "location",
+                "evidence_text": "Location: Coolant Loop, Skid B",
+                "source_file": "component_register.xlsx",
+                "source_location": {
+                    "sheet_name": "Components",
+                    "cell_reference": "D6"
                 },
                 "document_revision": null,
                 "effective_date": null,
@@ -1336,54 +1050,13 @@
     {
         "question_number": 18,
         "question": "What was the pressure limit before revision 3.2?",
-        "status": "evidence_found",
-        "answer": "Relevant evidence was found in the knowledge base. Review the supporting records below before treating them as a confirmed answer.",
+        "status": "answered",
+        "answer": "Before software revision 3.2, the normal HPU discharge pressure was 180 bar, measured using the earlier pressure sensor PS-04.",
         "evidence": [
             {
-                "fact_id": "F00048",
-                "score": 3,
-                "value": "Effective software revision 3.2, pressure sensor PS-04 is replaced by pressure sensor PS-04A at the HPU",
-                "attribute": "statement",
-                "evidence_text": "Effective software revision 3.2, pressure sensor PS-04 is replaced by pressure sensor PS-04A at the HPU",
-                "source_file": "ECN-1042.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00156",
-                "score": 3,
-                "value": "Note: earlier Aegis units shipped with pressure sensor PS-04. As of software revision 3.2, PS-04 is superseded by PS-04A; see",
-                "attribute": "statement",
-                "evidence_text": "Note: earlier Aegis units shipped with pressure sensor PS-04. As of software revision 3.2, PS-04 is superseded by PS-04A; see",
-                "source_file": "operator_manual.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00176",
-                "score": 3,
-                "value": "for software revision 3.2 and later; see ECN-1042 for the pressure change history.",
-                "attribute": "statement",
-                "evidence_text": "for software revision 3.2 and later; see ECN-1042 for the pressure change history.",
-                "source_file": "operator_manual.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
                 "fact_id": "F00178",
-                "score": 3,
+                "entity_id": "DOC:operator_manual.pdf:PAGE:1",
+                "score": 18,
                 "value": "Normal HPU discharge pressure is 200 bar on software revision 3.2 and later. On revisions prior to 3.2, normal",
                 "attribute": "statement",
                 "evidence_text": "Normal HPU discharge pressure is 200 bar on software revision 3.2 and later. On revisions prior to 3.2, normal",
@@ -1396,14 +1069,30 @@
                 "extraction_method": "rule_based"
             },
             {
-                "fact_id": "F00296",
-                "score": 3,
-                "value": "as of software revision 3.2 — see the Engineering Change Notices in this package before",
+                "fact_id": "F00051",
+                "entity_id": "DOC:ECN-1042.pdf:PAGE:1",
+                "score": 16,
+                "value": "Alongside the sensor change, the normal HPU discharge pressure setpoint is revised from 180 bar to 200 bar.",
                 "attribute": "statement",
-                "evidence_text": "as of software revision 3.2 — see the Engineering Change Notices in this package before",
+                "evidence_text": "Alongside the sensor change, the normal HPU discharge pressure setpoint is revised from 180 bar to 200 bar.",
+                "source_file": "ECN-1042.pdf",
+                "source_location": {
+                    "page_number": 1
+                },
+                "document_revision": null,
+                "effective_date": null,
+                "extraction_method": "rule_based"
+            },
+            {
+                "fact_id": "F00330",
+                "entity_id": "DOC:legacy_manual_v1.html:PARAGRAPH:40",
+                "score": 16,
+                "value": "Normal HPU discharge pressure is 180 bar, as measured by pressure sensor PS-04.",
+                "attribute": "statement",
+                "evidence_text": "Normal HPU discharge pressure is 180 bar, as measured by pressure sensor PS-04.",
                 "source_file": "legacy_manual_v1.html",
                 "source_location": {
-                    "paragraph_number": 6
+                    "paragraph_number": 40
                 },
                 "document_revision": null,
                 "effective_date": null,
@@ -1415,264 +1104,35 @@
         "question_number": 19,
         "question": "What is the maximum continuous operating temperature of PS-04A?",
         "status": "insufficient_evidence",
-        "answer": "The available knowledge base does not contain sufficient relevant evidence to answer this question.",
+        "answer": "The available knowledge base does not contain the maximum continuous operating temperature for PS-04A.",
         "evidence": []
     },
     {
         "question_number": 20,
         "question": "What is the calibration interval for the electrical system diagram's voltage sensor?",
-        "status": "explicitly_not_specified",
-        "answer": "The calibration interval is not specified on the available calibration form.",
-        "evidence": [
-            {
-                "fact_id": "F00527",
-                "score": 12,
-                "value": "No calibration interval is specified for PS-O4A on this form; recalibration",
-                "attribute": "statement",
-                "evidence_text": "No calibration interval is specified for PS-O4A on this form; recalibration",
-                "source_file": "scanned_appendix_calibration.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "ocr"
-            }
-        ]
+        "status": "insufficient_evidence",
+        "answer": "The knowledge base does not contain sufficient evidence to establish the calibration interval for the electrical diagram's voltage sensor.",
+        "evidence": []
     },
     {
         "question_number": 21,
         "question": "Who approved engineering bulletin ECN-1058?",
-        "status": "evidence_found",
-        "answer": "Relevant evidence was found in the knowledge base. Review the supporting records below before treating them as a confirmed answer.",
-        "evidence": [
-            {
-                "fact_id": "F00124",
-                "score": 2,
-                "value": "Engineering Change Notice ECN-1042 (pressure sensor replacement and setpoint change), ECN-1058 (alarm",
-                "attribute": "statement",
-                "evidence_text": "Engineering Change Notice ECN-1042 (pressure sensor replacement and setpoint change), ECN-1058 (alarm",
-                "source_file": "maintenance_manual.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00032",
-                "score": 1,
-                "value": "Engineering Change Notice",
-                "attribute": "statement",
-                "evidence_text": "Engineering Change Notice",
-                "source_file": "ECN-1042.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00035",
-                "score": 1,
-                "value": "Engineering Change Notice",
-                "attribute": "statement",
-                "evidence_text": "Engineering Change Notice",
-                "source_file": "ECN-1042.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00062",
-                "score": 1,
-                "value": "have been updated to reflect PS-04A and the 200 bar setpoint. See also ECN-1058 for a related alarm",
-                "attribute": "statement",
-                "evidence_text": "have been updated to reflect PS-04A and the 200 bar setpoint. See also ECN-1058 for a related alarm",
-                "source_file": "ECN-1042.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00064",
-                "score": 1,
-                "value": "Engineering Change Notice",
-                "attribute": "statement",
-                "evidence_text": "Engineering Change Notice",
-                "source_file": "ECN-1058.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            }
-        ]
+        "status": "insufficient_evidence",
+        "answer": "The available extracted knowledge base does not identify who approved engineering bulletin ECN-1058.",
+        "evidence": []
     },
     {
         "question_number": 22,
         "question": "What is the mean time between failures for the isolation valve IV-21?",
-        "status": "evidence_found",
-        "answer": "Relevant evidence was found in the knowledge base. Review the supporting records below before treating them as a confirmed answer.",
-        "evidence": [
-            {
-                "fact_id": "F00100",
-                "score": 6,
-                "value": "actuation of Isolation Valve IV-21.",
-                "attribute": "statement",
-                "evidence_text": "actuation of Isolation Valve IV-21.",
-                "source_file": "maintenance_manual.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00113",
-                "score": 6,
-                "value": "Isolation valve IV-21 is closed or partially closed.",
-                "attribute": "statement",
-                "evidence_text": "Isolation valve IV-21 is closed or partially closed.",
-                "source_file": "maintenance_manual.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00164",
-                "score": 6,
-                "value": "Isolation valve IV-21 is OPEN.",
-                "attribute": "statement",
-                "evidence_text": "Isolation valve IV-21 is OPEN.",
-                "source_file": "operator_manual.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00320",
-                "score": 6,
-                "value": "Isolation valve IV-21 is open.",
-                "attribute": "statement",
-                "evidence_text": "Isolation valve IV-21 is open.",
-                "source_file": "legacy_manual_v1.html",
-                "source_location": {
-                    "paragraph_number": 30
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00390",
-                "score": 6,
-                "value": "Isolation Valve 21",
-                "attribute": "common_name",
-                "evidence_text": "Common Name: Isolation Valve 21",
-                "source_file": "component_register.xlsx",
-                "source_location": {
-                    "sheet_name": "Components",
-                    "cell_reference": "B3"
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            }
-        ]
+        "status": "insufficient_evidence",
+        "answer": "The available knowledge base does not contain the mean time between failures for IV-21.",
+        "evidence": []
     },
     {
         "question_number": 23,
         "question": "Is the Aegis Series-7 HCS compatible with a 3-phase 400V supply?",
-        "status": "evidence_found",
-        "answer": "Relevant evidence was found in the knowledge base. Review the supporting records below before treating them as a confirmed answer.",
-        "evidence": [
-            {
-                "fact_id": "F00001",
-                "score": 3,
-                "value": "Aegis Series-7 HCS — Hydraulic Schematic (AEG-DWG-H01)",
-                "attribute": "statement",
-                "evidence_text": "Aegis Series-7 HCS — Hydraulic Schematic (AEG-DWG-H01)",
-                "source_file": "system_diagram_hydraulic.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00016",
-                "score": 3,
-                "value": "Aegis Series-7 HCS — Instrumentation Wiring Diagram (AEG-DWG-W03)",
-                "attribute": "statement",
-                "evidence_text": "Aegis Series-7 HCS — Instrumentation Wiring Diagram (AEG-DWG-W03)",
-                "source_file": "wiring_diagram.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00088",
-                "score": 3,
-                "value": "Aegis Series-7 HCS — Maintenance Manual",
-                "attribute": "statement",
-                "evidence_text": "Aegis Series-7 HCS — Maintenance Manual",
-                "source_file": "maintenance_manual.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00127",
-                "score": 3,
-                "value": "Aegis Series-7 HCS — Operator Manual",
-                "attribute": "statement",
-                "evidence_text": "Aegis Series-7 HCS — Operator Manual",
-                "source_file": "operator_manual.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            },
-            {
-                "fact_id": "F00134",
-                "score": 3,
-                "value": "The Aegis Series-7 Hydraulic Control System (HCS) provides closed-loop hydraulic pressure regulation for",
-                "attribute": "statement",
-                "evidence_text": "The Aegis Series-7 Hydraulic Control System (HCS) provides closed-loop hydraulic pressure regulation for",
-                "source_file": "operator_manual.pdf",
-                "source_location": {
-                    "page_number": 1
-                },
-                "document_revision": null,
-                "effective_date": null,
-                "extraction_method": "rule_based"
-            }
-        ]
+        "status": "insufficient_evidence",
+        "answer": "The available knowledge base does not contain sufficient evidence to confirm compatibility with a three-phase 400V electrical supply.",
+        "evidence": []
     }
 ]
